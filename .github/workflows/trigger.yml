@@ -1,0 +1,12 @@
+name: trigger
+on:
+    push:
+        branches: 
+            main
+    workflow_dispatch: 
+jobs:
+    job1:
+        runs-on: ubuntu-22.04
+        steps:
+            - name: first 
+              run : sudo apt update
