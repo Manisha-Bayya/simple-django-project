@@ -1,8 +1,7 @@
 var $DOM = $(document);
-$DOM.on('click', '#search_submit', function() {
+$DOM.on('click', '#search_submit', function() 
 
-    query = $(".search").val();
-    $('.search_results').empty()
+
 	$.ajax({
 		type: 'get',
 		url: '/search?query=' + query,
